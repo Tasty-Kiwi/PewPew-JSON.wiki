@@ -1,5 +1,5 @@
 # Types
-PewPewJson has 6 types. They are:
+PewPewJson has 7 types. They are:
 * `pos-array`. It is like a normal array, but it only holds 2 values: x and y.
 * `object`. It holds multiple named keys in itself.
 * `array`. It holds multiple unnamed keys in itself.
