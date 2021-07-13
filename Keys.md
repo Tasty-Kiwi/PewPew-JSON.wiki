@@ -123,42 +123,24 @@ The values in this page show what they mean. If you try to add them as-is, they 
 ```
 `helper_extras` object holds settings for helper-exclusive options. To use them, make sure you have `use_helpers` turned on.
 
-## `boolean` _use_shield_box_
+## `boolean` _use_shield_box / use_cannon_box_
 ```json
 {
   "helper_extras": {
-    "use_shield_box": "true / false"
-  }
-}
-```
-`use_shield_box` instructs the compiler whether to add shield box code or not.
-
-## `boolean` _use_cannon_box_
-```json
-{
-  "helper_extras": {
+    "use_shield_box": "true / false",
     "use_cannon_box": "true / false"
   }
 }
 ```
-`use_cannon_box` instructs the compiler whether to add cannon box code or not.
+`use_shield_box` and `use_cannon_box` instruct the compiler whether to add shield box and (or) cannon box code or not respectively.
 
-## `integer` _shield_box_modulo_
+## `integer` _shield_box_modulo / cannon_box_modulo_
 ```json
 {
   "helper_extras": {
-    "shield_box_modulo": "ticks"
-  }
-}
-```
-`shield_box_modulo` defines what modulo has to be at that time to spawn a shield box.
-
-## `integer` _cannon_box_modulo_
-```json
-{
-  "helper_extras": {
+    "shield_box_modulo": "ticks",
     "cannon_box_modulo": "ticks"
   }
 }
 ```
-`cannon_box_modulo` defines what modulo has to be at that time to spawn a cannon box.
+`shield_box_modulo` and `cannon_box_modulo` define what modulo has to be at that time to spawn a shield box and (or) a cannon box respectively.
