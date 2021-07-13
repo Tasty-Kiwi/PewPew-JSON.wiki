@@ -153,7 +153,7 @@ The values in this page show what they mean. If you try to add them as-is, they 
 ```
 `shield_box_modulo` defines what modulo has to be at that time to spawn a shield box.
 
-## `integer` _shield_box_modulo_
+## `integer` _cannon_box_modulo_
 ```json
 {
   "helper_extras": {
@@ -161,4 +161,4 @@ The values in this page show what they mean. If you try to add them as-is, they 
   }
 }
 ```
-`use_cannon_box` defines what modulo has to be at that time to spawn a cannon box.
+`cannon_box_modulo` defines what modulo has to be at that time to spawn a cannon box.
