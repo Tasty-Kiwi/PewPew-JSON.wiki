@@ -161,4 +161,4 @@ The values in this page show what they mean. If you try to add them as-is, they 
   }
 }
 ```
-`use_cannon_box` defines what modulo has to be at that time to spawn a shield box.
+`use_cannon_box` defines what modulo has to be at that time to spawn a cannon box.
