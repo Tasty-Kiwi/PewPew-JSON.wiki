@@ -22,7 +22,7 @@ The values in this page show what they mean. If you try to add them as-is, they 
 ```
 `level_size` defines the size of the level. It must be in range between 1 and 6000.
 
-## `int` _shields_
+## `integer` _shields_
 ```json
 {
   "options": {
