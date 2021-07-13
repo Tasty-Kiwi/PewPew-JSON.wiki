@@ -1,7 +1,9 @@
 # Keys
 PewPewJson consists of many keys and many possible values.
 ## Note:
-The values in this page show what they mean.
+The values in this page show what they mean. If you try to add them as-is, it <ins>will fail</ins>.
+***
+ not work
 
 ## `object` _options_
 ```json
@@ -56,8 +58,8 @@ The values in this page show what they mean.
 ```json
 {
   "options": {
-    "cannon_type": "CannonFrequency enum"
+    "cannon_frequency": "CannonFrequency enum"
   }
 }
 ```
-`cannon_type` defines the weapon's frequency. More information on enums: [ppl-utils wiki](https://github.com/jyaif/ppl-utils/wiki/API_pewpew_lib#enums)
+`cannon_frequency` defines the weapon's frequency. More information on enums: [ppl-utils wiki](https://github.com/jyaif/ppl-utils/wiki/API_pewpew_lib#enums)
