@@ -111,4 +111,34 @@ The values in this page show what they mean. If you try to add them as-is, they 
   }
 }
 ```
-`use_helpers` instructs the compiler to add a piece of code that lets you have shield and cannon boxes. Warning: the compiler doesn't give the helpers, but they can be easily gotten by copying helpers folder from `sample_useful_helpers` sample level.
+`use_helpers` instructs the compiler to add a piece of code that lets you have shield and cannon boxes. **Warning**: the compiler **DOES NOT** give the helpers, but they can be easily gotten by copying `helpers` folder from `sample_useful_helpers` sample level.
+
+
+## `object` _helper_extras_
+```json
+{
+  "helper_extras": {
+  }
+}
+```
+`helper_extras` object holds settings for helper-exclusive options. To use them, make sure you have `use_helpers` turned on.
+
+## `boolean` _use_shield_box_
+```json
+{
+  "helper_extras": {
+    "use_shield_box": "true / false"
+  }
+}
+```
+`use_shield_box` instructs the compiler whether to add shield box code or not.
+
+## `boolean` _use_cannon_box_
+```json
+{
+  "helper_extras": {
+    "use_cannon_box": "true / false"
+  }
+}
+```
+`use_cannon_box` instructs the compiler whether to add cannon box code or not.
