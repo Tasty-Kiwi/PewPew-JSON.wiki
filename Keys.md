@@ -61,3 +61,34 @@ The values in this page show what they mean. If you try to add them as-is, they 
 }
 ```
 `cannon_frequency` defines the weapon's frequency. More information on enums: [ppl-utils wiki](https://github.com/jyaif/ppl-utils/wiki/API_pewpew_lib#enums)
+
+## `number` _camera_distance_
+```json
+{
+  "options": {
+    "camera_distance": "zoom"
+  }
+}
+```
+`camera_distance` defines camera's zoom. Bigger values cause zoom out, while smaller values cause zoom in.
+
+## `string` _move_joystick_color / shoot_joystick_color_
+```json
+{
+  "options": {
+    "move_joystick_color": "rgba hex value without any # or 0x'es",
+    "shoot_joystick_color": "rgba hex value without any # or 0x'es"
+  }
+}
+```
+`move_joystick_color` and shoot_joystick_color define move joystick's and shoot joystick's colors respectively.
+
+## `number` _camera_rotation_x_axis_
+```json
+{
+  "options": {
+    "camera_rotation_x_axis": "rotation"
+  }
+}
+```
+`camera_rotation_x_axis` defines camera's rotation along the `x` axis. If you want to make the game look like third person 3D game, try values before -1, and if you want cursed pewpew, try values above 1.
