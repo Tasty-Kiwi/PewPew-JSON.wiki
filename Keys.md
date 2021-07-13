@@ -142,3 +142,23 @@ The values in this page show what they mean. If you try to add them as-is, they 
 }
 ```
 `use_cannon_box` instructs the compiler whether to add cannon box code or not.
+
+## `integer` _shield_box_modulo_
+```json
+{
+  "helper_extras": {
+    "shield_box_modulo": "ticks"
+  }
+}
+```
+`shield_box_modulo` defines what modulo has to be at that time to spawn a shield box.
+
+## `integer` _shield_box_modulo_
+```json
+{
+  "helper_extras": {
+    "cannon_box_modulo": "ticks"
+  }
+}
+```
+`use_cannon_box` defines what modulo has to be at that time to spawn a shield box.
