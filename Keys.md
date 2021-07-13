@@ -144,3 +144,29 @@ The values in this page show what they mean. If you try to add them as-is, they 
 }
 ```
 `shield_box_modulo` and `cannon_box_modulo` define what modulo has to be at that time to spawn a shield box and (or) a cannon box respectively.
+
+## `object_array` _entities_
+```json
+{
+  "entities": [
+  ]
+}
+```
+`entities` array holds all objects containing entity information.
+
+## `object` _Asteroid entity_
+```json
+{
+  "entity_type": "ASTEROID",
+  "attributes": ["x", "y"]
+}
+```
+
+## `object` _BAF entity_
+```json
+{
+  "entity_type": "BAF",
+  "attributes": ["x", "y", "angle", "speed"],
+  "lifetime": "any number; -1 to disable this feature"
+}
+```
