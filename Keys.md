@@ -92,3 +92,23 @@ The values in this page show what they mean. If you try to add them as-is, they 
 }
 ```
 `camera_rotation_x_axis` defines camera's rotation along the `x` axis. If you want to make the game look like third person 3D game, try values before -1, and if you want cursed pewpew, try values above 1.
+
+## `boolean` _respawn_enemies_
+```json
+{
+  "options": {
+    "respawn_enemies": "true / false"
+  }
+}
+```
+`respawn_enemies` instructs the compiler to add a piece of code that lets enemies respawn once they were killed.
+
+## `boolean` _use_helpers_
+```json
+{
+  "options": {
+    "use_helpers": "true / false"
+  }
+}
+```
+`use_helpers` instructs the compiler to add a piece of code that lets you have shield and cannon boxes. Warning: the compiler doesn't give the helpers, but they can be easily gotten by copying helpers folder from `sample_useful_helpers` sample level.
