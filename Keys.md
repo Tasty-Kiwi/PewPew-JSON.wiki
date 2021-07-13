@@ -1,9 +1,7 @@
 # Keys
 PewPewJson consists of many keys and many possible values.
 ## Note:
-The values in this page show what they mean. If you try to add them as-is, it <ins>will fail</ins>.
-***
- not work
+The values in this page show what they mean. If you try to add them as-is, it <ins>will not work</ins>.
 
 ## `object` _options_
 ```json
