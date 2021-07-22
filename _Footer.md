@@ -1,0 +1,1 @@
+<p align="center">Copyright &copy; Dominykas M. (Tasty Kiwi). Licence to-be added.</p>
