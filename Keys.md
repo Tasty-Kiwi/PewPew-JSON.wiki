@@ -113,6 +113,24 @@ The values in this page show what they mean. If you try to add them as-is, they 
 ```
 `use_helpers` instructs the compiler to add a piece of code that lets you have shield and cannon boxes. **Warning**: the compiler **DOES NOT** give the helpers, but they can be easily gotten by copying `helpers` folder from `sample_useful_helpers` sample level.
 
+## `object` _mesh_options_
+```json
+{
+  "mesh_options": {
+  }
+}
+```
+`mesh_options` object contains information for compiler generated mesh.
+
+## `string` _mesh_color_
+```json
+{
+  "mesh_options": {
+    "mesh_color": "rgba hex value without any # or 0x'es",
+  }
+}
+```
+`mesh_color` defines color for compiler generated mesh.
 
 ## `object` _helper_extras_
 ```json
@@ -145,6 +163,17 @@ The values in this page show what they mean. If you try to add them as-is, they 
 ```
 `shield_box_modulo` and `cannon_box_modulo` define what modulo has to be at that time to spawn a shield box and (or) a cannon box respectively.
 
+
+## `integer` _modulo_max_
+```json
+{
+  "helper_extras": {
+    "modulo_max": "ticks"
+  }
+}
+```
+`modulo_max` defines the max modulo.
+
 ## `object_array` _entities_
 ```json
 {
@@ -158,7 +187,7 @@ The values in this page show what they mean. If you try to add them as-is, they 
 ```json
 {
   "entity_type": "ASTEROID",
-  "attributes": ["x", "y"]
+  "attributes": ["number: x", "number: y"]
 }
 ```
 
@@ -167,5 +196,32 @@ The values in this page show what they mean. If you try to add them as-is, they 
 {
   "entity_type": "BAF",
   "attributes": ["number: x", "number: y", "number: angle", "number: speed", "integer: lifetime (-1 to disable this feature)"]
+}
+```
+
+## `object` _Bomb entity_
+```json
+{
+  "entity_type": "BOMB",
+  "attributes": ["number: x", "number: y"],
+  "bomb_type": "BombType enum"
+}
+```
+More information on enums: [ppl-utils wiki](https://github.com/jyaif/ppl-utils/wiki/API_pewpew_lib#enums)
+
+## `object` _Customizable entity_
+```json
+{
+  "entity_type": "CUSTOMIZABLE_ENTITY",
+  "attributes": ["number: x", "number: y"],
+  "mesh_path": "path to mesh, but without /dynamic/"
+}
+```
+
+## `object` _ Inertiac entity_
+```json
+{
+  "entity_type": "INERTIAC",
+  "attributes": ["number: x", "number: y", "number: acceleration", "number: angle"]
 }
 ```
