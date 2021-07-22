@@ -166,7 +166,6 @@ The values in this page show what they mean. If you try to add them as-is, they 
 ```json
 {
   "entity_type": "BAF",
-  "attributes": ["x", "y", "angle", "speed"],
-  "lifetime": "any number; -1 to disable this feature"
+  "attributes": ["number: x", "number: y", "number: angle", "number: speed", "integer: lifetime (-1 to disable this feature)"]
 }
 ```
