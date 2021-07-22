@@ -218,10 +218,54 @@ More information on enums: [ppl-utils wiki](https://github.com/jyaif/ppl-utils/w
 }
 ```
 
-## `object` _ Inertiac entity_
+## `object` _Inertiac entity_
 ```json
 {
   "entity_type": "INERTIAC",
   "attributes": ["number: x", "number: y", "number: acceleration", "number: angle"]
+}
+```
+
+## `object` _Mothership entity_
+```json
+{
+  "entity_type": "MOTHERSHIP",
+  "attributes": ["number: x", "number: y", "number: angle"],
+  "mothership_type": "MothershipType enum"
+}
+```
+More information on enums: [ppl-utils wiki](https://github.com/jyaif/ppl-utils/wiki/API_pewpew_lib#enums)
+
+## `object` _Rolling cube entity_
+```json
+{
+  "entity_type": "ROLLING_CUBE",
+  "attributes": ["number: x", "number: y"],
+  "wall_collisions": "true / false"
+}
+```
+
+## `object` _Rolling sphere entity_
+```json
+{
+  "entity_type": "ROLLING_SPHERE",
+  "attributes": ["number: x", "number: y", "number: angle", "number: speed"]
+}
+```
+
+## `object` _Wary entity_
+```json
+{
+  "entity_type": "WARY",
+  "attributes": ["number: x", "number: y"]
+}
+```
+
+## `object` _UFO entity_
+```json
+{
+  "entity_type": "UFO",
+  "attributes": ["number: x", "number: y"],
+  "wall_collisions": "true / false"
 }
 ```
