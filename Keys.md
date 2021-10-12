@@ -199,6 +199,22 @@ The values in this page show what they mean. If you try to add them as-is, they 
 }
 ```
 
+## `object` _Blue BAF entity_
+```json
+{
+  "entity_type": "BAF_BLUE",
+  "attributes": ["number: x", "number: y", "number: angle", "number: speed", "integer: lifetime (-1 to disable this feature)"]
+}
+```
+
+## `object` _Red BAF entity_
+```json
+{
+  "entity_type": "BAF_RED",
+  "attributes": ["number: x", "number: y", "number: angle", "number: speed", "integer: lifetime (-1 to disable this feature)"]
+}
+```
+
 ## `object` _Bomb entity_
 ```json
 {
