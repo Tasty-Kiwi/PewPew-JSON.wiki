@@ -1,1 +1,0 @@
-<p align="center">Copyright &copy; Dominykas M. (Tasty Kiwi). License TBA.</p>
